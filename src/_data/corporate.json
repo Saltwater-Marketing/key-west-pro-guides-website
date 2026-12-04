@@ -1,0 +1,143 @@
+{
+  "clientsNote": "Companies whose groups have fished with Key West Pro Guides: the client's Dec 2026 logo set plus four from the old Wix page (CertainTeed, Monsanto, ProSource, Rush Enterprises). Two columns sit left and right of the mission statement on desktop.",
+  "clientsLeft": [
+    {
+      "src": "corporate/clients/amazon.jpg",
+      "name": "Amazon"
+    },
+    {
+      "src": "corporate/clients/fedex.jpg",
+      "name": "FedEx Express"
+    },
+    {
+      "src": "corporate/clients/anheuser-busch.jpg",
+      "name": "Anheuser-Busch"
+    },
+    {
+      "src": "corporate/clients/caterpillar.jpg",
+      "name": "Caterpillar"
+    },
+    {
+      "src": "corporate/clients/home-depot.jpg",
+      "name": "The Home Depot"
+    },
+    {
+      "src": "corporate/clients/samuel-adams.jpg",
+      "name": "Samuel Adams"
+    },
+    {
+      "src": "corporate/clients/ford-racing.jpg",
+      "name": "Ford Racing"
+    },
+    {
+      "src": "corporate/clients/ruger.jpg",
+      "name": "Ruger"
+    },
+    {
+      "src": "corporate/clients/ferguson.jpg",
+      "name": "Ferguson Bath, Kitchen & Lighting Gallery"
+    },
+    {
+      "src": "corporate/clients/certainteed.jpg",
+      "name": "CertainTeed"
+    },
+    {
+      "src": "corporate/clients/us-smokeless.jpg",
+      "name": "U.S. Smokeless Tobacco Co."
+    },
+    {
+      "src": "corporate/clients/guardme.jpg",
+      "name": "GuardMe Security"
+    },
+    {
+      "src": "corporate/clients/rush-enterprises.jpg",
+      "name": "Rush Enterprises"
+    }
+  ],
+  "clientsRight": [
+    {
+      "src": "corporate/clients/delta.jpg",
+      "name": "Delta Air Lines"
+    },
+    {
+      "src": "corporate/clients/american-airlines.jpg",
+      "name": "American Airlines"
+    },
+    {
+      "src": "corporate/clients/ups.jpg",
+      "name": "UPS"
+    },
+    {
+      "src": "corporate/clients/pepsico.jpg",
+      "name": "PepsiCo"
+    },
+    {
+      "src": "corporate/clients/cabelas.jpg",
+      "name": "Cabela's"
+    },
+    {
+      "src": "corporate/clients/suzuki.jpg",
+      "name": "Suzuki"
+    },
+    {
+      "src": "corporate/clients/tony-stewart-racing.jpg",
+      "name": "Tony Stewart Racing"
+    },
+    {
+      "src": "corporate/clients/taurus.jpg",
+      "name": "Taurus"
+    },
+    {
+      "src": "corporate/clients/monsanto.jpg",
+      "name": "Monsanto"
+    },
+    {
+      "src": "corporate/clients/bradley.jpg",
+      "name": "Bradley"
+    },
+    {
+      "src": "corporate/clients/transcanada-turbines.jpg",
+      "name": "TransCanada Turbines"
+    },
+    {
+      "src": "corporate/clients/prosource.jpg",
+      "name": "ProSource Wholesale Floorcoverings"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Kaya Island Eats",
+      "address": "618 Duval St",
+      "map": "https://www.google.com/maps/search/?api=1&query=Kaya+Island+Eats+618+Duval+St+Key+West+FL"
+    },
+    {
+      "name": "Hurricane Hole",
+      "address": "5130 Overseas Hwy",
+      "map": "https://www.google.com/maps/search/?api=1&query=Hurricane+Hole+5130+Overseas+Hwy+Key+West+FL",
+      "logo": "corporate/restaurants/hurricane-hole.jpg"
+    },
+    {
+      "name": "Conch Republic Seafood Company",
+      "logo": "corporate/restaurants/conch-republic.jpg",
+      "address": "631 Greene St",
+      "map": "https://www.google.com/maps/search/?api=1&query=Conch+Republic+Seafood+Company+631+Greene+St+Key+West+FL"
+    },
+    {
+      "name": "Yellowfin Bar & Kitchen",
+      "address": "5950 Peninsular Ave",
+      "map": "https://www.google.com/maps/search/?api=1&query=Yellowfin+Bar+and+Kitchen+5950+Peninsular+Ave+Key+West+FL"
+    },
+    {
+      "name": "Hogfish Bar & Grill",
+      "logo": "corporate/restaurants/hogfish.jpg",
+      "address": "6810 Front St",
+      "map": "https://www.google.com/maps/search/?api=1&query=Hogfish+Bar+and+Grill+6810+Front+St+Stock+Island+FL"
+    },
+    {
+      "name": "Half Shell Raw Bar",
+      "logo": "corporate/restaurants/half-shell.jpg",
+      "address": "231 Margaret St",
+      "map": "https://www.google.com/maps/search/?api=1&query=Half+Shell+Raw+Bar+231+Margaret+St+Key+West+FL"
+    }
+  ]
+}
