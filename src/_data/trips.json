@@ -118,6 +118,16 @@
     "callToBook": true
   },
   {
+    "slug": "corporate-group-fishing",
+    "url": "/our-trips/corporate-group-fishing",
+    "name": "Corporate Trips",
+    "navLabel": "Corporate Trips",
+    "h1": "Corporate Fishing Trips in Key West",
+    "card": { "img": "wix/95e38a_2897bbf849ba40b8950ecc89d177b1d0.jpg", "alt": "Corporate group fishing trip with Key West Pro Guides", "blurb": "Multi-boat corporate outings with food, drinks and your catch cooked at a top Key West restaurant" },
+    "book": "https://book.vallypro.com/p/key-west-pro-guides",
+    "callToBook": true
+  },
+  {
     "slug": "family-fishing",
     "url": "/our-trips/family-fishing",
     "name": "Family Fishing",
