@@ -42,6 +42,14 @@
         "url": "/fishing-info/species"
       },
       {
+        "label": "Gulf of Mexico Shipwrecks",
+        "url": "/fishing-info/gulf-of-mexico-shipwrecks"
+      },
+      {
+        "label": "Atlantic Shipwrecks",
+        "url": "/fishing-info/atlantic-shipwrecks"
+      },
+      {
         "label": "Photo Gallery",
         "url": "/fishing-info/photo-gallery"
       },

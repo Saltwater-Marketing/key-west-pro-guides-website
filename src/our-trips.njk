@@ -15,7 +15,7 @@ crumbs:
   <div class="wrap">
     <div class="g3 trips">
       {% for t in (trips | inList("slug", tripinfo.homeOrder)) %}
-      {% set from = t.rates | minPrice %}{% set hrs = t.rates | hourRange %}
+      {% set from = t.card.from or (t.rates | minPrice) %}{% set hrs = t.rates | hourRange %}
       <a class="tcard" href="{{ t.url }}">
         <span class="tc-media">
           {% img t.card.img, t.card.alt, "(max-width: 700px) 100vw, (max-width: 1023px) 50vw, 400px", "" %}

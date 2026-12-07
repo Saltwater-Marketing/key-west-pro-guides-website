@@ -10,7 +10,7 @@ layout: base.njk
   </div></div>
 </section>
 
-{% set from = trip.rates | minPrice %}{% set hrs = trip.rates | hourRange %}
+{% set from = trip.card.from or (trip.rates | minPrice) %}{% set hrs = trip.rates | hourRange %}
 {% set guests = (tripinfo.boats[trip.boatType] | default("")).split(". ") | last | replace(".", "") if trip.boatType else "" %}
 <section class="facts-bar">
   <div class="wrap">

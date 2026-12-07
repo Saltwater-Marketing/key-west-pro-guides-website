@@ -5,7 +5,7 @@
     "name": "Backcountry Fishing",
     "navLabel": "Backcountry Fishing",
     "h1": "Backcountry Fishing in Key West",
-    "card": { "img": "cards/backcountry.jpg", "alt": "Angler holding a jack crevalle in the Key West backcountry", "blurb": "The quintessential Key West trip, exploring the islands and shallow waters" },
+    "card": { "img": "cards/backcountry.jpg", "alt": "Angler holding a jack crevalle in the Key West backcountry", "blurb": "The quintessential Key West trip, exploring the islands and shallow waters", "from": 800 },
     "book": "https://book.vallypro.com/p/key-west-pro-guides/trips/66eee197255757e0e50e62d9",
     "boatType": "backcountry",
     "rates": [
@@ -17,7 +17,7 @@
       { "t": "Split Tarpon", "d": "8 hours, 6 to 10am and 5 to 9pm", "p": 1400 },
       { "t": "Sunset Tarpon", "d": "4 hours, 5 to 9pm", "p": 750 }
     ],
-    "guides": ["austin-lawrence", "justin-scharaldi", "ryan-veach"],
+    "guides": ["anthony-solmo", "justin-scharaldi", "ryan-veach"],
     "faqs": [
       { "q": "How far is the run to the backcountry?", "a": "The typical run to the better spots is 15 to 20 minutes, depending on the target species." },
       { "q": "Is the backcountry good for first-time anglers and kids?" },
@@ -40,7 +40,8 @@
       { "t": "3/4 Day", "d": "6 hours", "p": 1400 },
       { "t": "Full Day", "d": "8 hours", "p": 1700 },
       { "t": "Mutton Spawn Trip", "d": "5 hours, 3 to 8pm, April to June", "p": 1200 }
-    ]
+    ],
+    "guides": ["anthony-solmo"]
   },
   {
     "slug": "offshore-fishing",
@@ -57,7 +58,8 @@
       { "t": "3/4 Day", "d": "6 hours", "p": 1400 },
       { "t": "Full Day", "d": "8 hours", "p": 1700 },
       { "t": "Mutton Spawn Trip", "d": "5 hours, 3 to 8pm, April to June", "p": 1200 }
-    ]
+    ],
+    "guides": ["anthony-solmo"]
   },
   {
     "slug": "shark-fishing",
@@ -91,7 +93,7 @@
       { "t": "Split Tarpon", "d": "8 hours, 6 to 10am and 5 to 9pm", "p": 1400 },
       { "t": "Sunset Tarpon", "d": "4 hours, 5 to 9pm", "p": 750 }
     ],
-    "guides": ["austin-lawrence"],
+    "guides": ["anthony-solmo"],
     "faqsFromPage": true
   },
   {

@@ -43,7 +43,7 @@ eleventyComputed:
 <section class="sec tint">
   <div class="wrap two">
     <div>
-      <h2>The Boat: {{ c.boat }}</h2>
+      <h2>{{ c.boatHeading or ("The Boat: " + c.boat) }}</h2>
       <ul class="specs">{% for s in c.specs %}{% if not loop.first %}<li>{{ s }}</li>{% endif %}{% endfor %}</ul>
     </div>
     {% if c.photos[1] %}{% img c.photos[1].src, c.photos[1].alt, "(max-width: 1023px) 100vw, 580px", "photo r11" %}{% endif %}

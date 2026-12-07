@@ -95,3 +95,10 @@
   [headers.values]
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
+
+# Capt. Austin Lawrence left the team (Dec 2026). His data is saved in docs/retired-captains/.
+[[redirects]]
+  from = "/our-guides/captain-austin-lawrence"
+  to = "/our-guides"
+  status = 301
+  force = true

@@ -16,7 +16,7 @@ crumbs:
     <div class="g3">
       {% for c in captains %}
       <a class="gcard" href="{{ c.url }}">
-        {% set pic = c.photos[0].src if c.slug == "austin-lawrence" else c.headshot %}
+        {% set pic = c.cardImg or c.headshot %}
         {% img pic, c.name, "(max-width: 1023px) 100vw, 400px", "" %}
         <span class="in"><h2>{{ c.name }}</h2><p>{{ c.boat }}</p></span>
       </a>
