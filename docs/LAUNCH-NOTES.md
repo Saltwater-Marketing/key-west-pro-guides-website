@@ -35,6 +35,8 @@ What the live Wix site loads today, and what to do in GTM:
 | LeadConnector (GHL) chat widget ("Hi there, have a question? Text us now.") | Hard-coded on Wix, not in GTM | Not in the new code. If the client wants the text-us chat, add it as a Custom HTML tag in GTM. |
 | Meta Pixel, Bing, Clarity | Not found | None to move. |
 
+**Dec 23, 2026 update:** the contact form sent no lead signal from launch (Nov 13) until this fix. `/confirmation` now pushes a `lead` event once, only after a real submission, and adds `?form=contact-us` to the address because the existing GTM lead trigger needs both. No GTM change is needed for form leads. Booking links also carry the Google Ads click ID (gclid, gbraid, wbraid) to VallyPro, so a fast tap on Book Now isn't lost.
+
 Embeds dropped per the approved changes: CommonNinja Google-reviews widget, Tripadvisor Certificate of Excellence badges (2012–2018), EmbedSocial hashtag feed, Google and Facebook 5-star badges. Kept: weatherwidget.io (loads when scrolled near).
 
 ## 3. Placeholders left on purpose (do not invent)

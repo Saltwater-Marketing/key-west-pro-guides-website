@@ -99,6 +99,16 @@
 (function(){var els=document.querySelectorAll('[data-src]');if(!els.length)return;function load(el){if(el.dataset.done)return;el.dataset.done=1;if(el.tagName==='IFRAME'){el.src=el.dataset.src;return;}var s=document.createElement('script');s.src=el.dataset.src;s.async=true;document.body.appendChild(s);}if(!('IntersectionObserver' in window)){els.forEach(load);return;}var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){load(e.target);io.unobserve(e.target);}});},{rootMargin:'400px'});els.forEach(function(el){io.observe(el);});})();
 (function(){var b=document.querySelector('.menu-btn'),m=document.getElementById('mnav');if(!b)return;b.addEventListener('click',function(){var o=m.classList.toggle('open');b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu');});})();
 </script>
+<script>
+/* Keeps the Google Ads click ID on VallyPro booking links, even when Book Now is tapped before Tag Manager loads. */
+(function(){
+  var keys=['gclid','gbraid','wbraid'],ids={},q=new URLSearchParams(location.search);
+  try{ids=JSON.parse(sessionStorage.getItem('adIds')||'{}');}catch(e){}
+  if(keys.some(function(k){return q.get(k);})){ids={};keys.forEach(function(k){if(q.get(k))ids[k]=q.get(k);});try{sessionStorage.setItem('adIds',JSON.stringify(ids));}catch(e){}}
+  if(!Object.keys(ids).length)return;
+  document.querySelectorAll('a[href^="https://book.vallypro.com/"]').forEach(function(a){var u=new URL(a.href);Object.keys(ids).forEach(function(k){if(!u.searchParams.has(k))u.searchParams.set(k,ids[k]);});a.href=u.toString();});
+})();
+</script>
 {{ footScript | safe }}
 </body>
 </html>

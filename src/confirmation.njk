@@ -12,3 +12,13 @@ noindex: true
 <p class="lead">Thank you very much for taking the time to fill out this form. We will contact you as soon as possible to discuss your trip.</p>
 </div>
 </section>
+<script>
+/* Sends the "lead" event once, only after a real form submission.
+   The GTM lead trigger also needs "contact-us" in the address, so it is added here. */
+(function(){
+  try{if(sessionStorage.getItem('kwpgLead')!=='1')return;sessionStorage.removeItem('kwpgLead');}catch(e){return;}
+  history.replaceState(null,'','/confirmation?form=contact-us');
+  window.dispatchEvent(new Event('scroll')); /* starts Tag Manager now instead of waiting 4 seconds */
+  window.dataLayer.push({event:'lead',form_name:'contact'});
+})();
+</script>

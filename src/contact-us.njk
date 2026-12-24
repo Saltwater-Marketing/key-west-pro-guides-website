@@ -81,5 +81,5 @@ callTimes: [AM, Afternoon, Evening, Other (specify in comments)]
   </div>
 </section>
 <script>
-(function(){var f=document.querySelector('form[name=contact]');if(!f)return;f.addEventListener('submit',function(e){var a=f.email.value.trim().toLowerCase(),b=f['confirm-email'].value.trim().toLowerCase();if(a!==b){e.preventDefault();f['confirm-email'].setCustomValidity('The two email addresses do not match.');f['confirm-email'].reportValidity();}});f['confirm-email'].addEventListener('input',function(){this.setCustomValidity('');});})();
+(function(){var f=document.querySelector('form[name=contact]');if(!f)return;f.addEventListener('submit',function(e){var a=f.email.value.trim().toLowerCase(),b=f['confirm-email'].value.trim().toLowerCase();if(a!==b){e.preventDefault();f['confirm-email'].setCustomValidity('The two email addresses do not match.');f['confirm-email'].reportValidity();return;}if(!f.company.value){try{sessionStorage.setItem('kwpgLead','1');}catch(x){}}});f['confirm-email'].addEventListener('input',function(){this.setCustomValidity('');});})();
 </script>

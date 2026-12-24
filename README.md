@@ -51,4 +51,4 @@ Only the Google Tag Manager container (GTM-NQP6TTK) is in the code, loaded on th
 
 ## Contact form
 
-The Contact page form uses Netlify Forms and sends visitors to `/confirmation` after submitting. In Netlify, open Forms, then Form notifications, and add an email notification to info@keywestproguides.com before launch.
+The Contact page form uses Netlify Forms and sends visitors to `/confirmation` after submitting. That page then sends the `lead` event to Tag Manager, once per real submission. In Netlify, open Forms, then Form notifications, and add an email notification to info@keywestproguides.com before launch.
